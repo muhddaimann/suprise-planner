@@ -1,0 +1,63 @@
+Interactive Surprise Planner              # 3-Day Skudai Itinerary
+├─ Context                                # 20–22 December 2026, Sunday–Tuesday.
+├─ Visual Identity
+│  ├─ Aesthetic                           # Nostalgic digital travel journal.
+│  ├─ Colour Palette                      # Sage green, warm ivory and forest green.
+│  ├─ Typography                          # Elegant serif headings and clean sans-serif body text.
+│  └─ Imagery
+│     ├─ Cover                            # Scenic UTM campus photograph.
+│     ├─ Day 1                            # Campus nostalgia and evening scenery.
+│     ├─ Day 2                            # Nature, recreation and city exploration.
+│     ├─ Day 3                            # Shopping, cafés and farewell moments.
+│     ├─ Composition                      # Postcard-style photographs with rounded corners.
+│     └─ Treatment                        # Warm tones and consistent colour grading.
+├─ Cover
+│  ├─ Title                               # “Three Days, Countless Memories.”
+│  ├─ Travel Dates                        # 20–22 December 2026.
+│  └─ Begin Our Adventure                 # Reveal the itinerary and start background music.
+├─ Trip Reveal                            # Gentle animated transition into the travel journal.
+├─ Itinerary                              # Present all three days in a scrollable layout.
+│  ├─ Day 1 – Arrival & Campus Nostalgia   # Sunday, 20 December 2026.
+│  │  └─ Night
+│  │     ├─ AEON Taman Universiti          # Casual shopping.
+│  │     ├─ Taman Universiti               # Dinner and food hunting.
+│  │     └─ UTM Campus Drive               # Revisit familiar campus memories.
+│  ├─ Day 2 – Recreation & JB Exploration  # Monday, 21 December 2026.
+│  │  ├─ Morning
+│  │  │  ├─ Tasik Ilmu                     # Brisk walk and campus trail.
+│  │  │  ├─ Dataran UTM                    # Campus photography.
+│  │  │  └─ Kacang Pool Haji               # Breakfast at Larkin.
+│  │  ├─ Afternoon
+│  │  │  ├─ Toppen Shopping Centre         # Shopping and rooftop leisure.
+│  │  │  ├─ IKEA Tebrau                    # Lunch and showroom exploration.
+│  │  │  └─ AEON Tebrau City               # Casual shopping.
+│  │  └─ Night
+│  │     ├─ Stulang Laut                   # Waterfront dining and sightseeing.
+│  │     └─ GSC Paradigm Mall              # Avengers: Doomsday.
+│  └─ Day 3 – Shopping & Departure         # Tuesday, 22 December 2026.
+│     ├─ Morning
+│     │  ├─ Taman Sri Pulai                # Local breakfast.
+│     │  └─ Johor Premium Outlets          # Designer outlet shopping.
+│     └─ Afternoon
+│        ├─ Tasek Central                 # Lunch and casual shopping.
+│        └─ Sutera Utama                   # Coffee and dessert.
+├─ Closing Message                        # “Here's to making more memories together.”
+├─ Ambient Experience
+│  ├─ Animations                          # Soft fades and staggered content reveals.
+│  ├─ Background Music                    # Soft nostalgic instrumental with gentle fade-in.
+│  └─ Music Toggle                        # Pause or resume background music.
+├─ Replay Surprise                        # Return to the cover and stop and rewind music.
+├─ Mobile & Accessibility
+│  ├─ Responsive Layout                   # Mobile-first with desktop compatibility.
+│  ├─ Readability                         # Comfortable spacing and sufficient contrast.
+│  ├─ Keyboard Navigation                 # Accessible controls and visible focus indicators.
+│  └─ Reduced Motion                      # Respect user animation preferences.
+└─ Implementation
+   ├─ Technology                          # Vanilla HTML, CSS and JavaScript.
+   ├─ Output                              # Standalone archive/sp01.html.
+   ├─ Image Selection                     # Accurate and appropriately licensed destination photographs.
+   ├─ Image Compilation                   # One cover photograph and two or three photographs per day.
+   ├─ Image Optimisation                  # Compressed WebP images with descriptive alternative text.
+   ├─ Asset Embedding                     # Embed images and audio directly into HTML.
+   ├─ Dependencies                        # No frameworks, backend or external dependencies.
+   └─ Deployment                          # Ready for static hosting.
